@@ -1,0 +1,10 @@
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\bin\Debug\LanguageTranslator-U7L2.exe.config
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\bin\Debug\LanguageTranslator-U7L2.exe
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\bin\Debug\LanguageTranslator-U7L2.pdb
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator-U7L2.csproj.AssemblyReference.cache
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator_U7L2.Form1.resources
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator_U7L2.Properties.Resources.resources
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator-U7L2.csproj.GenerateResource.cache
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator-U7L2.csproj.CoreCompileInputs.cache
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator-U7L2.exe
+C:\Users\S110730\source\repos\LanguageTranslator-U7L2\obj\Debug\LanguageTranslator-U7L2.pdb

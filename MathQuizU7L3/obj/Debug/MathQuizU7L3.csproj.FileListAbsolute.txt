@@ -1,0 +1,11 @@
+C:\Users\S110730\source\repos\MathQuizU7L3\bin\Debug\MathQuizU7L3.exe.config
+C:\Users\S110730\source\repos\MathQuizU7L3\bin\Debug\MathQuizU7L3.exe
+C:\Users\S110730\source\repos\MathQuizU7L3\bin\Debug\MathQuizU7L3.pdb
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.csproj.AssemblyReference.cache
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.Form1.resources
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.Properties.Resources.resources
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.csproj.GenerateResource.cache
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.csproj.CoreCompileInputs.cache
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.exe
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.pdb
+C:\Users\S110730\source\repos\MathQuizU7L3\obj\Debug\MathQuizU7L3.exe.config

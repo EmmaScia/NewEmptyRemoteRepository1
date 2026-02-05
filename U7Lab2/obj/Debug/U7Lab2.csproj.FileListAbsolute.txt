@@ -1,0 +1,10 @@
+C:\Users\S110730\source\repos\U7Lab2\bin\Debug\U7Lab2.exe.config
+C:\Users\S110730\source\repos\U7Lab2\bin\Debug\U7Lab2.exe
+C:\Users\S110730\source\repos\U7Lab2\bin\Debug\U7Lab2.pdb
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.csproj.AssemblyReference.cache
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.Form1.resources
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.Properties.Resources.resources
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.csproj.GenerateResource.cache
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.csproj.CoreCompileInputs.cache
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.exe
+C:\Users\S110730\source\repos\U7Lab2\obj\Debug\U7Lab2.pdb

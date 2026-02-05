@@ -1,0 +1,11 @@
+C:\Users\S110730\source\repos\U7L2PictureViewer\bin\Debug\U7L2PictureViewer.exe.config
+C:\Users\S110730\source\repos\U7L2PictureViewer\bin\Debug\U7L2PictureViewer.exe
+C:\Users\S110730\source\repos\U7L2PictureViewer\bin\Debug\U7L2PictureViewer.pdb
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.csproj.AssemblyReference.cache
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.Form1.resources
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.Properties.Resources.resources
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.csproj.GenerateResource.cache
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.csproj.CoreCompileInputs.cache
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.exe
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.pdb
+C:\Users\S110730\source\repos\U7L2PictureViewer\obj\Debug\U7L2PictureViewer.exe.config

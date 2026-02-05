@@ -1,0 +1,8 @@
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\bin\Debug\Unit6Project.exe.config
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\bin\Debug\Unit6Project.exe
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\bin\Debug\Unit6Project.pdb
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\obj\Debug\Unit6Project.csproj.AssemblyReference.cache
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\obj\Debug\Unit6Project.csproj.CoreCompileInputs.cache
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\obj\Debug\Unit6Project.exe
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\obj\Debug\Unit6Project.pdb
+C:\Users\S110730\source\repos\Unit6Project\Unit6Project\obj\Debug\Unit6Project.exe.config
